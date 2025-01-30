@@ -28,7 +28,7 @@ namespace CarRentalManagement.Server.Configurations.Entities
                  },
                  new ApplicationUser
                  {
-                     Id = "9e224968-33e4-46521-a6c6-9443d048cdb9",
+                     Id = "9e224968-33e4-4652-b7b7-8574d048cdb9",
                      Email = "user@localhost.com",
                      NormalizedEmail = "USER@LOCALHOST.COM",
                      FirstName = "System",
